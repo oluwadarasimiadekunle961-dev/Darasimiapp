@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/buttonCard"
+    android:layout_width="match_parent"
+    android:layout_height="75dp"
+    android:layout_margin="6dp"
+    app:cardBackgroundColor="#2D2D2D"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:strokeWidth="0dp"
+    app:rippleColor="#40FFFFFF">
+
+    <TextView
+        android:id="@+id/buttonText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium" />
+
+</com.google.android.material.card.MaterialCardView>
